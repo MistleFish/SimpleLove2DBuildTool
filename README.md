@@ -46,7 +46,8 @@ any included libraries's licenses are seperately outlined on their own findplace
 
 
 # TODO:  
-make linux build regularly  
+make linux packaging follow the regular love2d linux packaging guide  
+(its just so weird...)  
 
 otherwise, find a less like really freakin weird way to build the linux run tool?  
 like when i build SLBT it autobuilds LLRT  
