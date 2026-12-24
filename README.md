@@ -24,7 +24,7 @@ i dont have a windows system to test on.
     "LinuxLoveAppimage": "dist/linux/love"
 }
 ```
-these directories are local to the `SIMPLELOVEBUILD` folder
+these directories are local to the `SIMPLELOVEBUILD` folder  
 4) (building to windows) go to https://love2d.org/ and download "64-bit zipped" and unzip it in the directory listed for "WindowsLoveFiles"  
 (E.G: for the example above: it'd go under SIMPLELOVEBUILD/dist/windows/love.exe (and the other files around it))  
 4) (building to linux) go to https://love2d.org/ and download "AppImage x86_64" and copy it to the path listed under "LinuxLoveAppImage"  
