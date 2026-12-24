@@ -38,7 +38,6 @@ slbt build
 # Build:  
 setup haxe (see the haxe website.)  
 install https://lib.haxe.org/p/haxe-files/4.0.1/  
-install https://lib.haxe.org/p/zip/  
 run `haxe build.hxml`  
 
 # Legal mumbo jumbo:  
