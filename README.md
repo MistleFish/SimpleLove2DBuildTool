@@ -4,6 +4,7 @@ so im making one thats supposed to be a single file install with a simple buildf
 
 # Install!  
 simply put the release into your system path and it should work.  
+TODO: no release for now... im lazy and this is a personal project... maybe work on it more once game is release....   
 
 # Linux Support?  
 i use linux. but seeing the ways to package for linux i hate it!  
