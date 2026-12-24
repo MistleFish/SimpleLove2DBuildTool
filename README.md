@@ -7,7 +7,7 @@ simply put the release into your system path and it should work.
 TODO: no release for now... im lazy and this is a personal project... maybe work on it more once game is release....   
 
 # Linux Support?  
-i use linux. but seeing the ways to package for linux i hate it!  
+i use linux. but seeing the ways suggested to package a love2d game for linux i hate it!  
 so theres an included LinuxLove2DRunTool project specifically for building for linux.  
 feel ENTIRELY free to throw me a PR to add regular linux support. for now this is more a personal project  
 
@@ -16,8 +16,8 @@ i dont have a windows system to test on.
 (i know, blasphemy.... but!! you COULD add it if you wish!)  
 
 # Setup:  
-1) create a folder named "SIMPLELOVEBUILD" at the root of your love2d project  
-2) create a file named "BuildFile.json" inside the abovementioned folder  
+1) create a folder named `SIMPLELOVEBUILD` at the root of your love2d project  
+2) create a file named `BuildFile.json` inside the abovementioned folder  
 3) use the below json as a template  
 ```json
 {
