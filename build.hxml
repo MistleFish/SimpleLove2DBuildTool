@@ -1,0 +1,7 @@
+--class-path src
+--main Main
+--library haxe-files
+--cpp bin/cpp
+
+#embed the runtool so its still a single exe.
+--resource LinuxLove2DRunTool/bin/cpp/Main
