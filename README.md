@@ -41,7 +41,7 @@ install https://lib.haxe.org/p/haxe-files/4.0.1/
 run `haxe build.hxml`  
 
 # Legal mumbo jumbo:  
-inlcuded license pertains to everything in this github repo, anything packaged using this program does not require anything from me (but it is asked you pretty please mention me 🥺)  
+inlcuded license pertains to everything in this github repo, anything packaged using this program does not require anything to do with this project (but it is asked you pretty please mention me 🥺)  
 any included libraries's licenses are seperately outlined on their own findplaces (mainly haxelib)  
 
 
