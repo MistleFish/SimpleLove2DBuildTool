@@ -46,6 +46,8 @@ any included libraries's licenses are seperately outlined on their own findplace
 
 
 # TODO:  
+make this tool work on windows  
+
 make linux packaging follow the regular love2d linux packaging guide  
 (its just so weird...)  
 
